@@ -1,0 +1,4 @@
+# Used instead of the root .dockerignore when building .oss-scanner/Dockerfile. Unlike the root one, it keeps .git,
+# so the scan starts from a git checkout and a patch is a plain `git diff`.
+target
+db
