@@ -3,3 +3,4 @@
 CODEOWNERS @RomanBrodetski @perekopskiy @Deniallugo @popzxc
 .github/workflows/** @antonbaliasnikov @matter-labs/devops 
 .github/actions/** @antonbaliasnikov @RomanBrodetski @perekopskiy @Deniallugo @popzxc
+/.oss-scanner/ @vladbochok @0xValera
